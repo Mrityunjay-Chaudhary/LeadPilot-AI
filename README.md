@@ -156,7 +156,3 @@ Evaluation writes `evaluation/results/evaluation.json` and `evaluation/results/r
 - No real messaging, booking, social platform integration, CRM sync, or production monitoring exists.
 - SQLite and local retries are suitable for this prototype only.
 - The ASGI server (uvicorn) is included in `requirements.txt`.
-
-## AI assistance disclosure
-
-This repository was developed with AI coding assistance. The human author reviewed the implementation, ran the reported tests/evaluation, and should be prepared to explain the design and limitations during review.
