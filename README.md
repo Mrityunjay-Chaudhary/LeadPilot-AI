@@ -155,7 +155,7 @@ Evaluation writes `evaluation/results/evaluation.json` and `evaluation/results/r
 - LLM use is optional and has not been measured in the committed evaluation run.
 - No real messaging, booking, social platform integration, CRM sync, or production monitoring exists.
 - SQLite and local retries are suitable for this prototype only.
-- The ASGI server dependency is missing from `requirements.txt` at this time.
+- The ASGI server (uvicorn) is included in `requirements.txt`.
 
 ## AI assistance disclosure
 
